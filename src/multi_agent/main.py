@@ -11,7 +11,7 @@ warnings.filterwarnings("ignore", category=SyntaxWarning, module="pysbd")
 def run():
     """Run the crew."""
     inputs = {
-        "topic": "latest developments in AI agents",
+        "requirements": "Same warehouse inventory project as before, but add supplier management and purchase orders",
     }
 
     try:
